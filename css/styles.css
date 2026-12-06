@@ -1,0 +1,118 @@
+/* ------------------------------------------------------------------
+   Station Info: styles
+
+   Want a new look? Change the values in :root first. The colours,
+   font and spacing below all come from here.
+------------------------------------------------------------------- */
+
+:root {
+  --color-bg: #ffffff;
+  --color-text: #1b2733;
+  --color-muted: #5b6b7a;
+  --color-accent: #0b6e4f;
+  --color-border: #d9e0e6;
+
+  --font: system-ui, sans-serif;
+  --radius: 6px;
+  --space: 1rem;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--color-text);
+  background: var(--color-bg);
+  line-height: 1.5;
+}
+
+main {
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: var(--space);
+}
+
+h1 {
+  color: var(--color-accent);
+}
+
+/* Search bar and button -------------------------------------------- */
+
+#search-form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+#search-input {
+  flex: 1;
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  color: white;
+  background: var(--color-accent);
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+/* Station card: classes your card.js should use -------------------- */
+
+.station-card {
+  margin-top: var(--space);
+  padding: var(--space);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.station-card h2 {
+  margin: 0;
+}
+
+.station-card .station-code {
+  margin: 0 0 0.5rem;
+  color: var(--color-muted);
+  font-weight: 600;
+}
+
+.station-card dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.25rem 1rem;
+  margin: 0;
+}
+
+.station-card dt {
+  color: var(--color-muted);
+}
+
+.station-card dd {
+  margin: 0;
+}
+
+/* Departures table: classes your departures.js should use --------- */
+
+.departures {
+  margin-top: var(--space);
+}
+
+.departures table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.departures th,
+.departures td {
+  padding: 0.4rem 0.25rem;
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.sample-note,
+.no-results {
+  color: var(--color-muted);
+}

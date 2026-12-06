@@ -1,0 +1,15 @@
+{
+  "name": "station-info",
+  "version": "1.0.0",
+  "description": "A small website to search train stations in the UK and Europe and see their next departures",
+  "type": "module",
+  "scripts": {
+    "dev": "serve .",
+    "test": "vitest run"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.8",
+    "vitest": "^5.1.2"
+  }
+}
