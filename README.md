@@ -114,7 +114,7 @@ npm test
 ## How we work
 
 1. Pick up a ticket from the Issues list.
-2. Make a branch: `git checkout -b 03-search-and-station-card`
+2. Make a branch: `git checkout -b 03-station-logic`
 3. Make small commits with clear messages.
 4. Push and open a pull request using the template.
 5. A reviewer comments, you tweak, then it gets merged.
